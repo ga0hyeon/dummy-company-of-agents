@@ -1,0 +1,209 @@
+:root {
+  --bg: #f4efe6;
+  --sheet: #fffdf9;
+  --ink: #1c2430;
+  --muted: #4c6072;
+  --line: #d8cfbf;
+  --accent: #0e6ba8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: "Avenir Next", "Pretendard", "Noto Sans KR", sans-serif;
+  background:
+    radial-gradient(circle at 8% 10%, #fff7dd, transparent 30%),
+    radial-gradient(circle at 90% 18%, #d9ecff, transparent 30%),
+    var(--bg);
+}
+
+.page {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px 16px 40px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(26px, 4.8vw, 48px);
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #566270;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin: 10px 0 0;
+  color: var(--muted);
+}
+
+.panel {
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: var(--sheet);
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+.grid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+}
+
+label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+input,
+textarea,
+button {
+  font: inherit;
+}
+
+input,
+textarea {
+  border: 1px solid #c4cfdd;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: #fff;
+}
+
+.roadmap {
+  margin-top: 12px;
+}
+
+.roleGrid {
+  margin-top: 6px;
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.roleItem {
+  display: grid;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.mixHint {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #576c80;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  background: #e9eff8;
+  color: #244865;
+  font-weight: 700;
+}
+
+button:first-child {
+  background: var(--accent);
+  color: #fff;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.stats {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+}
+
+.stats article {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px;
+  background: linear-gradient(140deg, #f7fcff, #fffaf0);
+}
+
+.stats h3 {
+  margin: 0;
+  font-size: 13px;
+  color: #54697f;
+}
+
+.stats p {
+  margin: 8px 0 0;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.split {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+}
+
+.logList,
+.decisionList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  max-height: 450px;
+  overflow: auto;
+}
+
+.logList li,
+.decisionList li {
+  border: 1px solid #ddd5c8;
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.logTitle {
+  margin: 0;
+  font-weight: 800;
+}
+
+.logNote {
+  margin: 6px 0 0;
+  color: #50657a;
+  font-size: 13px;
+}
+
+.muted {
+  color: #607184;
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding: 18px 12px 28px;
+  }
+}
