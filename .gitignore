@@ -1,0 +1,4 @@
+node_modules
+.next
+.pnpm-store
+.DS_Store
